@@ -361,6 +361,7 @@ MonoBehaviour:
   Bot: 0
   Target: 0
   Arg: 
+  TestPassed: 0
   HandSound: {fileID: 8300000, guid: 6131c384e29992b4aa0c6c7e14563d26, type: 3}
 --- !u!1 &5727802891987853733
 GameObject:

@@ -685,6 +685,7 @@ MonoBehaviour:
   Bot: 0
   Target: 0
   Arg: 
+  TestPassed: 0
   Ship: {fileID: 589879978396753071}
   Destination: {fileID: 0}
   NumPoints: 5

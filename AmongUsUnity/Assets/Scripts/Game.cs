@@ -759,7 +759,8 @@ namespace AmongUsLan
         }
 
         // Task consoles are outlined yellow; the one in reach turns white (as in the original).
-        readonly MaterialPropertyBlock _mpb = new MaterialPropertyBlock();
+        // Created lazily: Unity forbids MaterialPropertyBlock in field initializers (throws in the Editor).
+        MaterialPropertyBlock _mpb;
         readonly HashSet<Console> _lit = new HashSet<Console>();
         static readonly Color TaskYellow = new Color(1f, 0.92f, 0.016f, 1f);
 
@@ -767,6 +768,7 @@ namespace AmongUsLan
         {
             var r = c.Image;
             if (r == null) return;
+            _mpb ??= new MaterialPropertyBlock();
             r.GetPropertyBlock(_mpb);
             _mpb.SetFloat("_Outline", on ? 1f : 0f);
             _mpb.SetColor("_OutlineColor", col);

@@ -630,6 +630,7 @@ MonoBehaviour:
   Bot: 0
   Target: 0
   Arg: 
+  TestPassed: 0
   XSpan:
     min: -2.5
     max: 2.5

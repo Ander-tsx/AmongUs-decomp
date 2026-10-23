@@ -934,6 +934,7 @@ MonoBehaviour:
   Bot: 0
   Target: 0
   Arg: 
+  TestPassed: 0
   YRange:
     min: -2.13
     max: 2.13
